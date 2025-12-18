@@ -1,0 +1,2 @@
+# gin
+setting up git
